@@ -1,0 +1,30 @@
+# IPv4 example for a NEW lab VM. Replace key placeholders before ifup.
+config interface 'loopback'
+	option device 'lo'
+	option proto 'static'
+	list ipaddr '127.0.0.1/8'
+
+config device
+	option name 'br-lan'
+	option type 'bridge'
+	list ports 'eth0'
+
+config interface 'lan'
+	option device 'br-lan'
+	option proto 'static'
+	list ipaddr '192.168.1.1/24'
+
+config interface 'wan'
+	option device 'eth1'
+	option proto 'dhcp'
+
+config interface 'wg0'
+	option proto 'wireguard'
+	option private_key '<ROUTER_A_PRIVATE_KEY>'
+	option listen_port '51820'
+	list addresses '10.20.20.1/24'
+
+config wireguard_wg0 'peer_b'
+	option description 'Router-B'
+	option public_key '<ROUTER_B_PUBLIC_KEY>'
+	list allowed_ips '10.20.20.2/32'

@@ -1,0 +1,22 @@
+# Merge into the STOCK firewall of a NEW VM; not a full firewall file.
+config zone 'vpn'
+	option name 'vpn'
+	list network 'wg0'
+	option input 'REJECT'
+	option output 'ACCEPT'
+	option forward 'REJECT'
+
+config rule 'wg_in'
+	option name 'Allow-WG-RouterB'
+	option src 'wan'
+	option src_ip '10.10.10.5'
+	option proto 'udp'
+	option dest_port '51820'
+	option target 'ACCEPT'
+
+config rule 'vpn_ping'
+	option name 'Allow-VPN-Ping'
+	option src 'vpn'
+	option proto 'icmp'
+	option icmp_type 'echo-request'
+	option target 'ACCEPT'
