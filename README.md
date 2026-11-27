@@ -17,7 +17,9 @@ The LAN links show attached virtual networks, not demonstrated traffic between L
 
 ## Status
 
-Saved VM settings and router files confirm OpenWrt 25.12.6, two isolated LANs, WireGuard peer configuration, a 25-second client keepalive and restricted VPN firewall rules. Successful handshakes, zero packet loss and recovery after reboot are **owner-reported outcomes**; the completion report and original test captures have not yet been supplied for this documentation review. See [verification and evidence limits](docs/verification.md).
+Claude's completion report dated November 27, 2026, as supplied by the owner, reports recent handshakes on both routers, **4/4 ping replies with 0% loss in each direction**, approximately **2.1 ms average tunnel latency**, and automatic reconnection after both routers rebooted. UCI configuration persisted and firewall protections remained enabled.
+
+Codex independently inspected saved VM settings and guest files read-only, confirming OpenWrt 25.12.6, interface/peer settings and firewall rules. Codex did not repeat the live tests. See the [completion report](docs/completion-report.md) and [verification provenance](docs/verification.md).
 
 LAN-to-LAN forwarding, remote Internet deployment, IPv6 VPN traffic and performance benchmarking are future extensions.
 
@@ -27,7 +29,7 @@ LAN-to-LAN forwarding, remote Internet deployment, IPv6 VPN traffic and performa
 - [Step-by-step reproduction](docs/reproduction.md), including installation and VirtualBox setup
 - [Firewall policy](docs/firewall.md)
 - [Verification procedure and results](docs/verification.md)
-- [Troubleshooting and evidence gaps](docs/troubleshooting.md)
+- [Actual troubleshooting history](docs/troubleshooting.md)
 - [Source provenance](evidence/inspection.md) and [screenshot requirements](evidence/screenshots/README.md)
 - [Security and publishing checks](SECURITY.md)
 
@@ -35,6 +37,6 @@ LAN-to-LAN forwarding, remote Internet deployment, IPv6 VPN traffic and performa
 
 ## Attribution and license
 
-The owner completed the practical with AI-assisted configuration and troubleshooting. AI also assisted with read-only inspection and preparation of this repository. The documentation distinguishes saved configuration, owner-reported results and independently observed evidence.
+The owner completed the practical with Claude-assisted configuration and troubleshooting. Codex prepared this repository using read-only inspection and the owner-supplied account of Claude's live verification.
 
 Original documentation and scripts are available under the [MIT License](LICENSE). OpenWrt, WireGuard and VirtualBox retain their respective licenses; their software and VM images are not distributed here.

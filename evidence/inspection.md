@@ -11,6 +11,8 @@ Cryptographic key values were replaced before configuration content was displaye
 
 The published configurations are newly written, sanitised IPv4 examples. Original disks, VM definitions, raw logs and private inspection scripts are not included. Disk inspection was offline and cannot establish a live handshake or packet-loss result. Router contents may change independently if a VM is running.
 
-## Primary-source gap
+## Report provenance
 
-The owner's completion report must be the primary source for the original incident chronology and measured results. It was requested but unavailable at preparation time. The project brief supplies owner-reported successes, which are labelled accordingly. No screenshots or output have been reconstructed as if they were original evidence.
+The owner subsequently supplied results and troubleshooting from Claude's completion report dated November 27, 2026. That summary is the primary source for the actual incident history, live handshakes, 4/4 replies and zero loss in each direction, approximately 2.1 ms average latency, and recovery after both routers rebooted. It is recorded in the [completion report](../docs/completion-report.md).
+
+Codex's independent observations remain limited to the earlier read-only inspection of saved files and logs. The supplied summary is not a raw transcript; original screenshots and terminal output remain unavailable. No screenshot or command output has been reconstructed as original evidence.

@@ -73,7 +73,10 @@ ip -4 addr show dev eth1
 ip -4 route
 apk update
 apk add kmod-wireguard wireguard-tools
+/etc/init.d/network restart
 ```
+
+The network restart reloads netifd after package installation, addressing a fault reported in the original practical. Wait for the OpenWrt console prompt before typing; premature keyboard input caused the original Router B to enter GRUB. Use short, individual commands to avoid the reported VirtualBox keyboard-injection truncation.
 
 OpenWrt 25.12 uses APK. Older releases may use `opkg`; this guide targets the inspected version. Do not install kernel modules from an unrelated release. LuCI's WireGuard protocol package is optional; the command-line procedure does not require it.
 

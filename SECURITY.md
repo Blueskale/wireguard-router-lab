@@ -18,7 +18,7 @@ Images require separate visual and OCR review. No image is currently included. T
 
 ## Release status
 
-See [security-review.md](evidence/security-review.md) for the checks actually executed. Report-based incident reconstruction, real screenshots and GitHub publication are pending. Do not turn owner-reported results into independently verified claims without their source evidence.
+See [security-review.md](evidence/security-review.md) for the checks actually executed. Claude's reported results and incident history are documented with attribution in the [completion report](docs/completion-report.md). Original screenshots and GitHub publication remain pending. Codex's read-only inspection is separate from Claude's reported live verification.
 
 ## Reporting
 

@@ -2,7 +2,7 @@
 
 No relevant original lab screenshot was available during preparation. No simulated terminal screenshot or generated image is presented as proof.
 
-When the completion report/captures are supplied, select only relevant regions:
+Claude's reported results are documented in the [completion report](../../docs/completion-report.md). If original captures are supplied later, select only relevant regions:
 
 1. Router A's WireGuard status with successful latest handshake.
 2. Router B's matching WireGuard status.
