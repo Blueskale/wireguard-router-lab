@@ -17,7 +17,7 @@ The LAN links show attached virtual networks, not demonstrated traffic between L
 
 ## Status
 
-Claude's completion report dated November 27, 2026, as supplied by the owner, reports recent handshakes on both routers, **4/4 ping replies with 0% loss in each direction**, approximately **2.1 ms average tunnel latency**, and automatic reconnection after both routers rebooted. UCI configuration persisted and firewall protections remained enabled.
+The completion report dated November 27, 2026, reports recent handshakes on both routers, **4/4 ping replies with 0% loss in each direction**, approximately **2.1 ms average tunnel latency**, and automatic reconnection after both routers rebooted. UCI configuration persisted and firewall protections remained enabled.
 
 Codex independently inspected saved VM settings and guest files read-only, confirming OpenWrt 25.12.6, interface/peer settings and firewall rules. Codex did not repeat the live tests. See the [completion report](docs/completion-report.md) and [verification provenance](docs/verification.md).
 
